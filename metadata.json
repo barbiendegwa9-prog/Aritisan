@@ -1,0 +1,6 @@
+{
+  "name": "Bakery Website & Ordering System",
+  "description": "An interactive premium website for a bakery featuring a product catalog, online ordering, real-time delivery tracking, customer reviews, photo gallery, blog, contact forms, and a comprehensive admin management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
